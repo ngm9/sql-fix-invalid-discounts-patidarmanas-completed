@@ -1,0 +1,23 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Logs and temp files
+*.log
+logs/
+.tmp/
+.tmp*/
+*.swp
+
+# Docker and database artifacts
+postgres-data/
+*.sql~
+
+# Misc
+node_modules/
+.env

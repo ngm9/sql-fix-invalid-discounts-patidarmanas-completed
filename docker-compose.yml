@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: postgres
+    container_name: utkrusht_postgres
+    environment:
+      POSTGRES_DB: utkrusht_db
+      POSTGRES_USER: utkrusht_user
+      POSTGRES_PASSWORD: utkrusht_pass
+    ports:
+      - 5432:5432
+    volumes:
+      - ./init_database.sql:/docker-entrypoint-initdb.d/init_database.sql:ro
